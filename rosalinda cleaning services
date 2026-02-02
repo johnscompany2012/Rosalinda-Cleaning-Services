@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cleaning Services | Residential & Commercial Cleaning</title>
+  <meta name="description" content="Cleaning Services provides reliable residential & commercial cleaning. A division of John’s Drywall LLC. Serving Benson, Raleigh, and surrounding areas." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Cleaning Services | Residential & Commercial Cleaning" />
+  <meta property="og:description" content="Professional residential & commercial cleaning. A division of John’s Drywall LLC." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111b2e;
+      --muted:#9fb0d0;
+      --text:#eaf0ff;
+      --accent:#55d6be;
+      --accent2:#7aa7ff;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max:1100px;
+      --pad:22px;
+      --font: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background:
+        radial-gradient(1200px 600px at 20% 0%, rgba(122,167,255,.18), transparent 55%),
+        radial-gradient(900px 500px at 95% 10%, rgba(85,214,190,.14), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+
+    /* Top bar */
+    .topbar{
+      position:sticky; top:0; z-index:20;
+      backdrop-filter: blur(12px);
+      background: rgba(11,18,32,.72);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 220px;
+    }
+    .logo{
+      width:40px; height:40px; border-radius:12px;
+      background: linear-gradient(135deg,var(--accent),var(--accent2));
+      box-shadow: var(--shadow);
+      position:relative;
+    }
+    .logo:after{
+      content:"";
+      position:absolute; inset:9px;
+      border-radius:10px;
+      border:2px solid rgba(255,255,255,.65);
+    }
+    .brand h1{
+      margin:0;
+      font-size:16px;
+      letter-spacing:.3px;
+      line-height:1.15;
+    }
+    .brand small{display:block; color:var(--muted); font-weight:600; margin-top:2px}
+
+    nav{
+      display:flex; gap:14px; flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    nav a{
+      color: rgba(234,240,255,.86);
+      font-weight:650;
+      font-size:14px;
+      padding:8px 10px;
+      border-radius:12px;
+      border:1px solid transparent;
+    }
+    nav a:hover{border-color:var(--border); background: rgba(255,255,255,.04)}
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:12px 14px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.05);
+      font-weight:750;
+      font-size:14px;
+      cursor:pointer;
+      transition: transform .08s ease, background .2s ease;
+      user-select:none;
+    }
+    .btn:hover{background: rgba(255,255,255,.08)}
+    .btn:active{transform: translateY(1px)}
+    .btn.primary{
+      border-color: rgba(85,214,190,.35);
+      background: linear-gradient(135deg, rgba(85,214,190,.22), rgba(122,167,255,.18));
+    }
+
+    /* Hero */
+    .hero{padding:56px 0 26px}
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .hero-card{
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(17,27,46,.65);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      overflow:hidden;
+      position:relative;
+    }
+    .tag{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-size:13px;
+      font-weight:750;
+      color: rgba(234,240,255,.9);
+      border:1px solid var(--border);
+      border-radius:999px;
+      padding:8px 12px;
+      background: rgba(255,255,255,.04);
+    }
+    .tag b{color: var(--accent)}
+    .hero h2{
+      margin:16px 0 10px;
+      font-size:38px;
+      line-height:1.08;
+      letter-spacing:-.6px;
+    }
+    .hero p{
+      margin:0 0 18px;
+      color: rgba(234,240,255,.82);
+      font-size:16px;
+      max-width: 60ch;
+    }
+    .cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:10px}
+
+    .mini{
+      display:grid; gap:12px;
+    }
+    .stat{
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(17,27,46,.55);
+      padding: 18px;
+    }
+    .stat h3{margin:0; font-size:15px}
+    .stat p{margin:8px 0 0; color:var(--muted); font-weight:600; font-size:14px}
+    .checklist{margin:12px 0 0; padding-left:18px; color: rgba(234,240,255,.85)}
+    .checklist li{margin:6px 0}
+    .muted{color:var(--muted)}
+
+    /* Sections */
+    section{padding: 26px 0}
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:16px; flex-wrap:wrap;
+      margin-bottom: 14px;
+    }
+    .section-title h3{
+      margin:0;
+      font-size:22px;
+      letter-spacing:-.2px;
+    }
+    .section-title p{
+      margin:0;
+      color:var(--muted);
+      font-weight:600;
+      max-width: 70ch;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .card{
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(17,27,46,.55);
+      box-shadow: 0 12px 24px rgba(0,0,0,.18);
+      padding: var(--pad);
+      min-height: 150px;
+    }
+    .card h4{margin:0 0 8px; font-size:16px}
+    .card p{margin:0; color: rgba(234,240,255,.8); font-weight:600}
+
+    .chips{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+    .chip{
+      font-size:12px; font-weight:750;
+      color: rgba(234,240,255,.88);
+      border:1px solid var(--border);
+      border-radius:999px;
+      padding:7px 10px;
+      background: rgba(255,255,255,.04);
+    }
+
+    /* Quote box */
+    .quote{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .quote .card{min-height:auto}
+    label{display:block; font-weight:750; margin:12px 0 6px}
+    input, textarea, select{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      outline:none;
+      font-weight:650;
+      font-family: var(--font);
+    }
+    textarea{min-height:110px; resize:vertical}
+    .two{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+    }
+    .fine{font-size:12px; color: var(--muted); margin-top:10px; font-weight:650}
+
+    /* Footer */
+    footer{
+      padding:28px 0 40px;
+      border-top:1px solid var(--border);
+      color: rgba(234,240,255,.86);
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:start;
+    }
+    .kicker{
+      color: rgba(234,240,255,.86);
+      font-weight:650;
+      margin: 0 0 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns:1fr; }
+      .grid3{grid-template-columns:1fr; }
+      .quote{grid-template-columns:1fr;}
+      .footer-grid{grid-template-columns:1fr;}
+      nav{display:none;}
+      .brand{min-width:auto}
+      .hero h2{font-size:32px}
+    }
+  </style>
+
+  <!-- LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Cleaning Services",
+    "description": "Residential & Commercial Cleaning. A division of John’s Drywall LLC.",
+    "telephone": "+1-919-224-7929",
+    "email": "johnscompany2012@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "308 West Brooklyn Street",
+      "addressLocality": "Benson",
+      "addressRegion": "NC",
+      "postalCode": "27504",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Benson, NC", "Raleigh, NC", "Garner, NC", "Clayton, NC", "Apex, NC", "Cary, NC", "Fuquay-Varina, NC", "Smithfield, NC"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="wrap">
+      <div class="topbar-inner">
+        <a class="brand" href="#top">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>Cleaning Services</h1>
+            <small>Residential & Commercial • A division of John’s Drywall LLC</small>
+          </div>
+        </a>
+
+        <nav aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#areas">Service Areas</a>
+          <a href="#quote">Get a Quote</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="btn primary" href="tel:+19192247929">Call: (919) 224-7929</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header id="top" class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="tag"><b>Fast quotes</b> • Reliable clean • Professional results</div>
+          <h2>Clean homes. Clean businesses. <br/>Done right.</h2>
+          <p>
+            <strong>Cleaning Services</strong> provides dependable <strong>residential</strong> and <strong>commercial</strong> cleaning.
+            We show up on time, work with checklists, and leave every space looking sharp.
+            <span class="muted">A division of John’s Drywall LLC.</span>
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#quote">Get a Free Quote</a>
+            <a class="btn" href="sms:+19192247929?&body=Hi%20Cleaning%20Services%2C%20I%20need%20a%20quote%20for%20cleaning.%20Address%3A%20%0AType%20(Residential%2FCommercial)%3A%20%0ASize%3A%20%0ATiming%3A%20">Text for a Quote</a>
+            <a class="btn" href="mailto:johnscompany2012@gmail.com?subject=Cleaning%20Quote%20Request&body=Hi%20Cleaning%20Services%2C%0A%0AI%20would%20like%20a%20quote%20for%20cleaning.%0A%0AAddress%3A%0AType%20(Residential%2FCommercial)%3A%0ASquare%20Footage%20(if%20known)%3A%0AFrequency%20(one-time%2Fweekly%2Fbi-weekly%2Fmonthly)%3A%0ASpecial%20requests%3A%0A%0AThanks!">Email Us</a>
+          </div>
+
+          <ul class="checklist">
+            <li>One-time, recurring, move-in/move-out</li>
+            <li>Offices, retail, restaurants, and more</li>
+            <li>Detail-focused: kitchens, bathrooms, floors, glass</li>
+          </ul>
+        </div>
+
+        <div class="mini">
+          <div class="stat">
+            <h3>What we’re known for</h3>
+            <p>Consistent quality + clear communication.</p>
+            <div class="chips">
+              <span class="chip">Checklists</span>
+              <span class="chip">On-time arrival</span>
+              <span class="chip">Supplies available</span>
+              <span class="chip">Insured workflow*</span>
+            </div>
+            <p class="fine">*Confirm insurance details in your quote if needed.</p>
+          </div>
+
+          <div class="stat">
+            <h3>Want a quick estimate?</h3>
+            <p>Text us your address + type of cleaning, and we’ll respond ASAP.</p>
+            <div class="cta-row" style="margin-top:12px">
+              <a class="btn primary" href="sms:+19192247929?&body=Hi%20Cleaning%20Services%2C%20I%20need%20a%20quick%20estimate.%0AAddress%3A%20%0AType%3A%20Residential%20or%20Commercial%0ASize%3A%20%0ATiming%3A%20">Text Now</a>
+              <a class="btn" href="#services">View Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-title">
+        <h3>Services</h3>
+        <p>Choose one-time or recurring cleaning. We can customize a checklist for your space.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h4>Residential Cleaning</h4>
+          <p>Standard, deep cleaning, and recurring plans for houses & apartments.</p>
+          <div class="chips">
+            <span class="chip">Bathrooms</span>
+            <span class="chip">Kitchens</span>
+            <span class="chip">Floors</span>
+            <span class="chip">Dusting</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4>Commercial Cleaning</h4>
+          <p>Professional cleaning for offices, retail, restaurants, and facilities.</p>
+          <div class="chips">
+            <span class="chip">After-hours options</span>
+            <span class="chip">Restrooms</span>
+            <span class="chip">Trash service</span>
+            <span class="chip">Glass & doors</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4>Move-In / Move-Out</h4>
+          <p>Detailed cleaning for turnovers, rentals, listings, and new tenants.</p>
+          <div class="chips">
+            <span class="chip">Inside cabinets</span>
+            <span class="chip">Baseboards</span>
+            <span class="chip">Appliances</span>
+            <span class="chip">Spot walls</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-title">
+        <h3>How it works</h3>
+        <p>Simple process so you know exactly what to expect.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h4>1) Quick Quote</h4>
+          <p>Call/text/email us with your address, size, and cleaning type.</p>
+        </div>
+        <div class="card">
+          <h4>2) Confirm Checklist</h4>
+          <p>We confirm what’s included (and any add-ons) before the job.</p>
+        </div>
+        <div class="card">
+          <h4>3) Clean & Walkthrough</h4>
+          <p>We clean, then you review. If anything needs attention, we handle it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas -->
+  <section id="areas">
+    <div class="wrap">
+      <div class="section-title">
+        <h3>Service areas</h3>
+        <p>Based in Benson, NC. Serving the surrounding Triangle area.</p>
+      </div>
+
+      <div class="card">
+        <p style="margin:0; font-weight:700; color: rgba(234,240,255,.9)">
+          Benson • Raleigh • Garner • Clayton • Apex • Cary • Fuquay-Varina • Smithfield • Surrounding areas
+        </p>
+        <p class="fine">Not sure if you’re in range? Text your ZIP code and we’ll confirm.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote + Contact -->
+  <section id="quote">
+    <div class="wrap">
+      <div class="section-title">
+        <h3>Get a free quote</h3>
+        <p>Fill this out and tap “Create Message” — it will open your email ready to send.</p>
+      </div>
+
+      <div class="quote">
+        <div class="card">
+          <h4 style="margin:0 0 8px">Quote Form</h4>
+
+          <div class="two">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" placeholder="Your name" />
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" placeholder="(###) ###-####" />
+            </div>
+          </div>
+
+          <label for="type">Cleaning Type</label>
+          <select id="type">
+            <option>Residential</option>
+            <option>Commercial</option>
+            <option>Move-In / Move-Out</option>
+          </select>
+
+          <div class="two">
+            <div>
+              <label for="size">Approx. size</label>
+              <input id="size" placeholder="Sq ft or # beds/# baths" />
+            </div>
+            <div>
+              <label for="frequency">Frequency</label>
+              <select id="frequency">
+                <option>One-time</option>
+                <option>Weekly</option>
+                <option>Bi-weekly</option>
+                <option>Monthly</option>
+                <option>Custom</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="address">Service Address</label>
+          <input id="address" placeholder="Street, City, State" />
+
+          <label for="notes">Notes / Special Requests</label>
+          <textarea id="notes" placeholder="Any priority areas, pets, access info, or schedule needs?"></textarea>
+
+          <div class="cta-row">
+            <button class="btn primary" onclick="createEmail()">Create Message</button>
+            <a class="btn" href="tel:+19192247929">Call Now</a>
+            <a class="btn" href="sms:+19192247929">Text Us</a>
+          </div>
+
+          <p class="fine">Tip: You can also screenshot this page and text it to us.</p>
+        </div>
+
+        <div class="card" id="contact">
+          <h4 style="margin:0 0 8px">Contact</h4>
+          <p style="margin:0 0 12px; color: rgba(234,240,255,.82); font-weight:650">
+            Cleaning Services — Residential & Commercial Cleaning<br/>
+            <span class="muted">A division of John’s Drywall LLC</span>
+          </p>
+
+          <p style="margin:0 0 10px"><strong>Phone:</strong> <a href="tel:+19192247929">(919) 224-7929</a></p>
+          <p style="margin:0 0 10px"><strong>Email:</strong> <a href="mailto:johnscompany2012@gmail.com">johnscompany2012@gmail.com</a></p>
+          <p style="margin:0 0 14px"><strong>Office:</strong> 308 West Brooklyn Street, Benson, NC 27504</p>
+
+          <div class="chips">
+            <span class="chip">Free quotes</span>
+            <span class="chip">Residential</span>
+            <span class="chip">Commercial</span>
+            <span class="chip">Move-outs</span>
+          </div>
+
+          <div style="margin-top:14px">
+            <a class="btn primary" href="mailto:johnscompany2012@gmail.com?subject=Cleaning%20Quote%20Request">Email for Quote</a>
+          </div>
+
+          <p class="fine">Want reviews here later? Add Google Reviews screenshots or links and we’ll build a “Reviews” section.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="kicker"><strong>Cleaning Services</strong> — Residential & Commercial</p>
+          <p class="muted" style="margin:0">
+            A division of John’s Drywall LLC • Benson, NC •
+            <a href="tel:+19192247929">(919) 224-7929</a> •
+            <a href="mailto:johnscompany2012@gmail.com">johnscompany2012@gmail.com</a>
+          </p>
+        </div>
+        <div style="text-align:left">
+          <p class="muted" style="margin:0">
+            © <span id="year"></span> Cleaning Services. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function createEmail(){
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const type = document.getElementById('type').value;
+      const size = document.getElementById('size').value.trim();
+      const freq = document.getElementById('frequency').value;
+      const address = document.getElementById('address').value.trim();
+      const notes = document.getElementById('notes').value.trim();
+
+      const subject = encodeURIComponent("Cleaning Quote Request - " + (type || "Cleaning"));
+      const body =
+`Hi Cleaning Services,
+
+I would like a quote for: ${type}
+Name: ${name || "-"}
+Phone: ${phone || "-"}
+Address: ${address || "-"}
+
+Approx. size: ${size || "-"}
+Frequency: ${freq || "-"}
+
+Notes / Requests:
+${notes || "-"}
+
+Thanks!`;
+
+      const mailto = "mailto:johnscompany2012@gmail.com?subject=" + subject + "&body=" + encodeURIComponent(body);
+      window.location.href = mailto;
+    }
+  </script>
+</body>
+</html>
